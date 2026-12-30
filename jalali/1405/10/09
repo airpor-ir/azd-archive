@@ -61,8 +61,8 @@
       "board_registration": null,
       "board_aircraft": "100",
       "first_seen": "2026-12-30T20:45:01+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:38:42+03:30",
+      "gone_at": "2026-12-31T02:23:27+03:30",
       "history": []
     },
     "DZD9448": {
@@ -95,8 +95,8 @@
       "board_registration": null,
       "board_aircraft": "146-100",
       "first_seen": "2026-12-30T20:45:01+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:38:42+03:30",
+      "gone_at": "2026-12-31T02:23:27+03:30",
       "history": []
     },
     "SJT8624": {
@@ -129,8 +129,8 @@
       "board_registration": null,
       "board_aircraft": "EMB145",
       "first_seen": "2026-12-30T20:45:01+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:38:42+03:30",
+      "gone_at": "2026-12-31T02:23:27+03:30",
       "history": []
     },
     "CPN6950": {
@@ -163,8 +163,8 @@
       "board_registration": null,
       "board_aircraft": "737-100",
       "first_seen": "2026-12-30T20:45:01+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:38:42+03:30",
+      "gone_at": "2026-12-31T02:23:27+03:30",
       "history": []
     },
     "DZD9441": {
@@ -194,8 +194,8 @@
       "board_registration": null,
       "board_aircraft": "BAE146",
       "first_seen": "2026-12-30T20:45:01+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:38:42+03:30",
+      "gone_at": "2026-12-31T02:23:27+03:30",
       "history": []
     },
     "RAI7533": {
@@ -225,8 +225,8 @@
       "board_registration": null,
       "board_aircraft": "EMB145",
       "first_seen": "2026-12-30T20:45:01+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:38:42+03:30",
+      "gone_at": "2026-12-31T02:23:27+03:30",
       "history": []
     }
   },
@@ -326,8 +326,8 @@
       "board_registration": null,
       "board_aircraft": "MD83",
       "first_seen": "2026-12-30T20:45:01+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:38:42+03:30",
+      "gone_at": "2026-12-31T02:23:27+03:30",
       "history": []
     },
     "IRA3495": {
@@ -359,8 +359,8 @@
       "board_registration": null,
       "board_aircraft": "100",
       "first_seen": "2026-12-30T20:45:01+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:38:42+03:30",
+      "gone_at": "2026-12-31T02:23:27+03:30",
       "history": []
     },
     "DZD9442": {
@@ -392,8 +392,8 @@
       "board_registration": null,
       "board_aircraft": "BAE146",
       "first_seen": "2026-12-30T20:45:01+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:38:42+03:30",
+      "gone_at": "2026-12-31T02:23:27+03:30",
       "history": []
     },
     "SJT8625": {
@@ -425,8 +425,8 @@
       "board_registration": null,
       "board_aircraft": "EMB145",
       "first_seen": "2026-12-30T20:45:01+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:38:42+03:30",
+      "gone_at": "2026-12-31T02:23:27+03:30",
       "history": []
     },
     "CPN6951": {
@@ -458,8 +458,8 @@
       "board_registration": null,
       "board_aircraft": "MDC-DC-9-82",
       "first_seen": "2026-12-30T20:45:01+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:38:42+03:30",
+      "gone_at": "2026-12-31T02:23:27+03:30",
       "history": []
     }
   }
