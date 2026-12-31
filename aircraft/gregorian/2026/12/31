@@ -1,0 +1,39 @@
+{
+  "arrivals": {
+    "DZD9419": {
+      "flight_number": "DZD9419",
+      "registration": "EP-DZH",
+      "type": null,
+      "icao24": "731348",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  },
+  "departures": {
+    "RAI7527": {
+      "flight_number": "RAI7527",
+      "registration": "EP-NEC",
+      "type": null,
+      "icao24": "7338a3",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "DZD9418": {
+      "flight_number": "DZD9418",
+      "registration": "EP-DZH",
+      "type": null,
+      "icao24": "731348",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  }
+}

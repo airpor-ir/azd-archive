@@ -1,0 +1,138 @@
+{
+  "arrivals": {
+    "AXV7774": {
+      "flight_number": "AXV7774",
+      "registration": "EP-SAP",
+      "type": null,
+      "icao24": "734c30",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "IRA3494": {
+      "flight_number": "IRA3494",
+      "registration": "EP-CFR",
+      "type": null,
+      "icao24": "730cd2",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "SJT8624": {
+      "flight_number": "SJT8624",
+      "registration": "EP-JEK",
+      "type": null,
+      "icao24": "7328ab",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "CPN6950": {
+      "flight_number": "CPN6950",
+      "registration": "EP-CAQ",
+      "type": null,
+      "icao24": "730c31",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "DZD9441": {
+      "flight_number": "DZD9441",
+      "registration": "EP-DZI",
+      "type": null,
+      "icao24": "731349",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  },
+  "departures": {
+    "DZD9418": {
+      "flight_number": "DZD9418",
+      "registration": "EP-DZI",
+      "type": null,
+      "icao24": "731349",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "PYA2361": {
+      "flight_number": "PYA2361",
+      "registration": "EP-PUR",
+      "type": null,
+      "icao24": "7342b2",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "AXV7775": {
+      "flight_number": "AXV7775",
+      "registration": "EP-SAP",
+      "type": null,
+      "icao24": "734c30",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "IRA3495": {
+      "flight_number": "IRA3495",
+      "registration": "EP-CFR",
+      "type": null,
+      "icao24": "730cd2",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "DZD9442": {
+      "flight_number": "DZD9442",
+      "registration": "EP-DZH",
+      "type": null,
+      "icao24": "731348",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "SJT8625": {
+      "flight_number": "SJT8625",
+      "registration": "EP-JEK",
+      "type": null,
+      "icao24": "7328ab",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "CPN6951": {
+      "flight_number": "CPN6951",
+      "registration": "EP-CAQ",
+      "type": null,
+      "icao24": "730c31",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  }
+}
