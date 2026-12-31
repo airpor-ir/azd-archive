@@ -388,6 +388,39 @@
       "last_seen": null,
       "gone_at": null,
       "history": []
+    },
+    "SJT8625": {
+      "flight_number": "SJT8625",
+      "airline": {
+        "en": "AsaJet",
+        "fa": "آسا جت"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2026-12-31T23:55:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "Cancelled",
+        "fa": "باطل شد"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "باطل شد"
+      },
+      "gate": null,
+      "check_in_text": null,
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": "EMB145",
+      "first_seen": "2026-12-31T06:02:12+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
     }
   }
 }
