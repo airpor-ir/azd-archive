@@ -176,7 +176,7 @@
       },
       "flight_type": "domestic",
       "scheduled": "2026-12-31T17:00:00",
-      "estimated": "2026-12-31T17:00:00",
+      "estimated": "2026-12-31T17:15:00",
       "actual": null,
       "dispatch_status": null,
       "remark": {
@@ -224,6 +224,15 @@
                 "en": null,
                 "fa": "اعلام ورود"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T17:21:59+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-31T17:00:00",
+              "2026-12-31T17:15:00"
             ]
           }
         }
@@ -846,12 +855,12 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Check-in Now",
-        "fa": "پذیرش مسافر"
+        "en": "Check-in Closed",
+        "fa": "پایان پذیرش مسافر"
       },
       "board_status": {
         "en": null,
-        "fa": "ورود به سالن بازرسی | پذیرش مسافر"
+        "fa": "ورود به سالن بازرسی | پایان پذیرش مسافر"
       },
       "gate": null,
       "check_in_text": "4",
@@ -906,6 +915,31 @@
               {
                 "en": null,
                 "fa": "ورود به سالن بازرسی | پذیرش مسافر"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T17:21:59+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش مسافر"
+              },
+              {
+                "en": "Check-in Closed",
+                "fa": "پایان پذیرش مسافر"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "ورود به سالن بازرسی | پذیرش مسافر"
+              },
+              {
+                "en": null,
+                "fa": "ورود به سالن بازرسی | پایان پذیرش مسافر"
               }
             ]
           }
