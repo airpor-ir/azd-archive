@@ -379,14 +379,14 @@
       "scheduled": "2027-01-01T22:10:00",
       "estimated": null,
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": null,
+        "fa": "منتظر اعلام بعدی"
       },
-      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "منتظر اعلام بعدی"
       },
       "belt": null,
       "board_registration": null,
@@ -394,7 +394,37 @@
       "first_seen": "2027-01-01T15:41:34+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T21:51:34+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": null,
+                "fa": "منتظر اعلام بعدی"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "منتظر اعلام بعدی"
+              }
+            ]
+          }
+        }
+      ]
     },
     "SJT8624": {
       "flight_number": "SJT8624",
@@ -408,16 +438,16 @@
       },
       "flight_type": "domestic",
       "scheduled": "2027-01-01T23:20:00",
-      "estimated": null,
+      "estimated": "2027-01-02T00:10:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Delayed",
+        "fa": "تاخیردارد"
       },
       "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "تاخیردارد00:10"
       },
       "belt": null,
       "board_registration": null,
@@ -425,7 +455,37 @@
       "first_seen": "2027-01-01T15:41:34+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T21:51:34+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2027-01-02T00:10:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیردارد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "تاخیردارد00:10"
+              }
+            ]
+          }
+        }
+      ]
     }
   },
   "departures": {
@@ -780,16 +840,16 @@
       },
       "flight_type": "domestic",
       "scheduled": "2027-01-01T23:15:00",
-      "estimated": null,
+      "estimated": "2027-01-02T00:10:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Delayed",
+        "fa": "تاخیردارد"
       },
       "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "تاخیردارد00:10"
       },
       "gate": null,
       "check_in_text": null,
@@ -799,7 +859,37 @@
       "first_seen": "2027-01-01T15:41:34+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T21:51:34+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2027-01-02T00:10:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیردارد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "تاخیردارد00:10"
+              }
+            ]
+          }
+        }
+      ]
     },
     "SJT8625": {
       "flight_number": "SJT8625",
@@ -813,16 +903,16 @@
       },
       "flight_type": "domestic",
       "scheduled": "2027-01-01T23:55:00",
-      "estimated": null,
+      "estimated": "2027-01-02T00:50:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Delayed",
+        "fa": "تاخیردارد"
       },
       "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "تاخیردارد00:50"
       },
       "gate": null,
       "check_in_text": null,
@@ -832,7 +922,37 @@
       "first_seen": "2027-01-01T15:41:34+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T21:51:34+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2027-01-02T00:50:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیردارد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "تاخیردارد00:50"
+              }
+            ]
+          }
+        }
+      ]
     }
   }
 }
