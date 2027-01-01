@@ -46,6 +46,17 @@
         "board THR"
       ]
     },
+    "DZD9449": {
+      "flight_number": "DZD9449",
+      "registration": "EP-DZH",
+      "type": "RJ85",
+      "icao24": "731348",
+      "tracked_from": "2026-12-31T16:11:06+03:30",
+      "tracked_to": "2026-12-31T17:18:14+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
     "ISP1837": {
       "flight_number": "ISP1837",
       "registration": "EP-JIB",
