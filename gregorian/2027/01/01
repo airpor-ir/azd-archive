@@ -316,7 +316,7 @@
       },
       "flight_type": "domestic",
       "scheduled": "2027-01-01T22:00:00",
-      "estimated": "2027-01-01T23:10:00",
+      "estimated": "2027-01-01T23:45:00",
       "actual": null,
       "dispatch_status": {
         "en": "Delayed",
@@ -325,7 +325,7 @@
       "remark": null,
       "board_status": {
         "en": null,
-        "fa": "تاخیردارد23:10"
+        "fa": "تاخیردارد23:45"
       },
       "belt": null,
       "board_registration": null,
@@ -362,6 +362,25 @@
               }
             ]
           }
+        },
+        {
+          "at": "2027-01-01T23:31:32+03:30",
+          "changes": {
+            "estimated": [
+              "2027-01-01T23:10:00",
+              "2027-01-01T23:45:00"
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "تاخیردارد23:10"
+              },
+              {
+                "en": null,
+                "fa": "تاخیردارد23:45"
+              }
+            ]
+          }
         }
       ]
     },
@@ -377,16 +396,16 @@
       },
       "flight_type": "domestic",
       "scheduled": "2027-01-01T22:10:00",
-      "estimated": null,
+      "estimated": "2027-01-01T23:30:00",
       "actual": null,
-      "dispatch_status": null,
-      "remark": {
-        "en": null,
-        "fa": "منتظر اعلام بعدی"
+      "dispatch_status": {
+        "en": "Delayed",
+        "fa": "تاخیردارد"
       },
+      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "منتظر اعلام بعدی"
+        "fa": "تاخیردارد23:30"
       },
       "belt": null,
       "board_registration": null,
@@ -420,6 +439,39 @@
               {
                 "en": null,
                 "fa": "منتظر اعلام بعدی"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T23:31:32+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2027-01-01T23:30:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Delayed",
+                "fa": "تاخیردارد"
+              }
+            ],
+            "remark": [
+              {
+                "en": null,
+                "fa": "منتظر اعلام بعدی"
+              },
+              null
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "منتظر اعلام بعدی"
+              },
+              {
+                "en": null,
+                "fa": "تاخیردارد23:30"
               }
             ]
           }
@@ -846,13 +898,16 @@
         "en": "Delayed",
         "fa": "تاخیردارد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "پذیرش مسافر"
+      },
       "board_status": {
         "en": null,
-        "fa": "تاخیردارد00:10"
+        "fa": "تاخیردارد00:10 | پذیرش مسافر"
       },
       "gate": null,
-      "check_in_text": null,
+      "check_in_text": "7",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": "EMB145",
@@ -888,6 +943,32 @@
               }
             ]
           }
+        },
+        {
+          "at": "2027-01-01T23:31:32+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش مسافر"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "تاخیردارد00:10"
+              },
+              {
+                "en": null,
+                "fa": "تاخیردارد00:10 | پذیرش مسافر"
+              }
+            ],
+            "check_in_text": [
+              null,
+              "7"
+            ]
+          }
         }
       ]
     },
@@ -909,13 +990,16 @@
         "en": "Delayed",
         "fa": "تاخیردارد"
       },
-      "remark": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "پذیرش مسافر"
+      },
       "board_status": {
         "en": null,
-        "fa": "تاخیردارد00:50"
+        "fa": "تاخیردارد00:50 | پذیرش مسافر"
       },
       "gate": null,
-      "check_in_text": null,
+      "check_in_text": "6",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": "EMB145",
@@ -949,6 +1033,32 @@
                 "en": null,
                 "fa": "تاخیردارد00:50"
               }
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T23:31:32+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش مسافر"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "تاخیردارد00:50"
+              },
+              {
+                "en": null,
+                "fa": "تاخیردارد00:50 | پذیرش مسافر"
+              }
+            ],
+            "check_in_text": [
+              null,
+              "6"
             ]
           }
         }
