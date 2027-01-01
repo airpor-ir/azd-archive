@@ -180,6 +180,37 @@
       "last_seen": null,
       "gone_at": null,
       "history": []
+    },
+    "CPN6950": {
+      "flight_number": "CPN6950",
+      "airline": {
+        "en": "Caspian Airlines",
+        "fa": "کاسپین"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-02T17:50:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "belt": null,
+      "board_registration": null,
+      "board_aircraft": "737-100",
+      "first_seen": "2027-01-02T00:11:30+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
     }
   },
   "departures": {
@@ -370,6 +401,39 @@
       "board_registration": null,
       "board_aircraft": "EMB145",
       "first_seen": "2027-01-01T19:31:34+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "IRA3495": {
+      "flight_number": "IRA3495",
+      "airline": {
+        "en": "Iran Air",
+        "fa": "ایران ایر"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-02T17:40:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "gate": null,
+      "check_in_text": null,
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": "100",
+      "first_seen": "2027-01-02T00:11:30+03:30",
       "last_seen": null,
       "gone_at": null,
       "history": []
