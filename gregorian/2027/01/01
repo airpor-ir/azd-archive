@@ -334,8 +334,8 @@
       "board_registration": null,
       "board_aircraft": "EMB145",
       "first_seen": "2027-01-01T15:41:34+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-02T00:21:30+03:30",
+      "gone_at": "2027-01-02T01:31:31+03:30",
       "history": [
         {
           "at": "2027-01-01T19:31:34+03:30",
@@ -457,8 +457,8 @@
       "board_registration": null,
       "board_aircraft": "146-100",
       "first_seen": "2027-01-01T15:41:34+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-02T00:21:30+03:30",
+      "gone_at": "2027-01-02T01:31:31+03:30",
       "history": [
         {
           "at": "2027-01-01T21:51:34+03:30",
@@ -582,10 +582,13 @@
         "en": "Arrived",
         "fa": "نشست"
       },
-      "remark": null,
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
+      },
       "board_status": {
         "en": null,
-        "fa": "نشست00:15"
+        "fa": "نشست00:15 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -652,6 +655,28 @@
               {
                 "en": null,
                 "fa": "نشست00:15"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2027-01-02T01:31:31+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "نشست00:15"
+              },
+              {
+                "en": null,
+                "fa": "نشست00:15 | پایان دریافت بار"
               }
             ]
           }
@@ -1011,19 +1036,16 @@
       },
       "flight_type": "domestic",
       "scheduled": "2027-01-01T23:15:00",
-      "estimated": "2027-01-02T00:10:00",
-      "actual": null,
+      "estimated": null,
+      "actual": "2027-01-02T01:20:00",
       "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیردارد"
+        "en": "Departed",
+        "fa": "پروازکرد"
       },
-      "remark": {
-        "en": "Check-in Closed",
-        "fa": "پایان پذیرش مسافر"
-      },
+      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "تاخیردارد00:10 | پایان پذیرش مسافر"
+        "fa": "پروازکرد01:20"
       },
       "gate": null,
       "check_in_text": "7",
@@ -1113,6 +1135,46 @@
               }
             ]
           }
+        },
+        {
+          "at": "2027-01-02T01:31:31+03:30",
+          "changes": {
+            "estimated": [
+              "2027-01-02T00:10:00",
+              null
+            ],
+            "actual": [
+              null,
+              "2027-01-02T01:20:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیردارد"
+              },
+              {
+                "en": "Departed",
+                "fa": "پروازکرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Check-in Closed",
+                "fa": "پایان پذیرش مسافر"
+              },
+              null
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "تاخیردارد00:10 | پایان پذیرش مسافر"
+              },
+              {
+                "en": null,
+                "fa": "پروازکرد01:20"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1128,19 +1190,16 @@
       },
       "flight_type": "domestic",
       "scheduled": "2027-01-01T23:55:00",
-      "estimated": "2027-01-02T00:50:00",
+      "estimated": null,
       "actual": null,
-      "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیردارد"
-      },
+      "dispatch_status": null,
       "remark": {
-        "en": "Check-in Now",
-        "fa": "پذیرش مسافر"
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
       },
       "board_status": {
         "en": null,
-        "fa": "تاخیردارد00:50 | پذیرش مسافر"
+        "fa": "آماده پرواز"
       },
       "gate": null,
       "check_in_text": "6",
@@ -1203,6 +1262,42 @@
             "check_in_text": [
               null,
               "6"
+            ]
+          }
+        },
+        {
+          "at": "2027-01-02T01:31:31+03:30",
+          "changes": {
+            "estimated": [
+              "2027-01-02T00:50:00",
+              null
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیردارد"
+              },
+              null
+            ],
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش مسافر"
+              },
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "تاخیردارد00:50 | پذیرش مسافر"
+              },
+              {
+                "en": null,
+                "fa": "آماده پرواز"
+              }
             ]
           }
         }
