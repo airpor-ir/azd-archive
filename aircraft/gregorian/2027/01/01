@@ -1,0 +1,83 @@
+{
+  "arrivals": {
+    "DZD9450": {
+      "flight_number": "DZD9450",
+      "registration": "EP-DZH",
+      "type": "RJ85",
+      "icao24": "731348",
+      "tracked_from": "2027-01-01T11:32:03+03:30",
+      "tracked_to": "2027-01-01T11:32:03+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "RAI7526": {
+      "flight_number": "RAI7526",
+      "registration": "EP-NEC",
+      "type": null,
+      "icao24": "7338a3",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "DZD9441": {
+      "flight_number": "DZD9441",
+      "registration": "EP-DZI",
+      "type": null,
+      "icao24": "731349",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "SJT8624": {
+      "flight_number": "SJT8624",
+      "registration": "EP-JEK",
+      "type": null,
+      "icao24": "7328ab",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  },
+  "departures": {
+    "DZD9442": {
+      "flight_number": "DZD9442",
+      "registration": "EP-DZI",
+      "type": null,
+      "icao24": "731349",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "RAI7527": {
+      "flight_number": "RAI7527",
+      "registration": "EP-NEB",
+      "type": "E145",
+      "icao24": "7338a2",
+      "tracked_from": "2027-01-02T02:08:16+03:30",
+      "tracked_to": "2027-01-02T02:08:16+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "SJT8625": {
+      "flight_number": "SJT8625",
+      "registration": "EP-JEK",
+      "type": null,
+      "icao24": "7328ab",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  }
+}
